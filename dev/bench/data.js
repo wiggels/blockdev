@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1788581425112,
+  "lastUpdate": 1796494005543,
   "repoUrl": "https://github.com/wiggels/blockdev",
   "entries": {
     "Benchmark": [
@@ -905,6 +905,84 @@ window.BENCHMARK_DATA = {
             "name": "live/lsblk_spawn_reference",
             "value": 2651559,
             "range": "± 28800",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "wiggels@gmail.com",
+            "name": "Hunter Wigelsworth",
+            "username": "wiggels"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "fd4fff4c0bf99356be0ec29da7eb5ed85d0ea9e5",
+          "message": "Merge pull request #23 from wiggels/release-plz-2026-12-05T18-02-55Z",
+          "timestamp": "2026-12-05T12:04:21-06:00",
+          "tree_id": "efc0f80050fdad42fdc8e25da8afa501ef57a815",
+          "url": "https://github.com/wiggels/blockdev/commit/fd4fff4c0bf99356be0ec29da7eb5ed85d0ea9e5"
+        },
+        "date": 1796494005006,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "calib/cpu",
+            "value": 92153,
+            "range": "± 269",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "calib/syscall",
+            "value": 93960,
+            "range": "± 586",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "walk/disks/16",
+            "value": 1114281,
+            "range": "± 11116",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "walk/disks/256",
+            "value": 18128207,
+            "range": "± 587155",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "filters/system_256",
+            "value": 6793,
+            "range": "± 22",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "filters/find_by_name_miss_256",
+            "value": 104,
+            "range": "± 4",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "filters/find_anywhere_miss_256",
+            "value": 2543,
+            "range": "± 10",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "live/get_devices",
+            "value": 707294,
+            "range": "± 3017",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "live/lsblk_spawn_reference",
+            "value": 3307389,
+            "range": "± 21481",
             "unit": "ns/iter"
           }
         ]
