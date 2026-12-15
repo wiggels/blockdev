@@ -1,0 +1,6 @@
+# full report on every pr -- project %, delta, per-file -- instead of the
+# default patch-only one-liner
+comment:
+  layout: "header, diff, flags, files, footer"
+  hide_project_coverage: false
+  require_changes: false
