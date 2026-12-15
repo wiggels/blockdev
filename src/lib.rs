@@ -681,8 +681,8 @@ mod tests {
         let d = BlockDevices::default();
         assert!(d.is_empty());
         assert_eq!(d.len(), 0);
-        assert!(d.system().is_empty());
-        assert!(d.non_system().is_empty());
+        assert_eq!(d.system(), [] as [&BlockDevice; 0]);
+        assert_eq!(d.non_system(), [] as [&BlockDevice; 0]);
         assert!(d.find_by_name("sda").is_none());
     }
 
