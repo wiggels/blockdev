@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797309336143,
+  "lastUpdate": 1797309911328,
   "repoUrl": "https://github.com/wiggels/blockdev",
   "entries": {
     "Benchmark": [
@@ -1139,6 +1139,84 @@ window.BENCHMARK_DATA = {
             "name": "live/lsblk_spawn_reference",
             "value": 1672746,
             "range": "± 4795",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "wiggels@gmail.com",
+            "name": "Hunter Wigelsworth",
+            "username": "wiggels"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d957d54601384f62a6d5f80ddf7ef8e6880cfd50",
+          "message": "Merge pull request #29 from wiggels/fix/rustix-advisory\n\nchore(deps): bump rustix to 1.1.6 (RUSTSEC-2026-0486)",
+          "timestamp": "2026-12-14T22:42:59-06:00",
+          "tree_id": "d143ff2e4fe244d7cdfbd4f207118b810a7d799e",
+          "url": "https://github.com/wiggels/blockdev/commit/d957d54601384f62a6d5f80ddf7ef8e6880cfd50"
+        },
+        "date": 1797309910805,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "calib/cpu",
+            "value": 67908,
+            "range": "± 95",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "calib/syscall",
+            "value": 25393,
+            "range": "± 575",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "walk/disks/16",
+            "value": 298550,
+            "range": "± 3163",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "walk/disks/256",
+            "value": 5473369,
+            "range": "± 31751",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "filters/system_256",
+            "value": 4861,
+            "range": "± 36",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "filters/find_by_name_miss_256",
+            "value": 81,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "filters/find_anywhere_miss_256",
+            "value": 1611,
+            "range": "± 4",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "live/get_devices",
+            "value": 320059,
+            "range": "± 1522",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "live/lsblk_spawn_reference",
+            "value": 1661322,
+            "range": "± 5364",
             "unit": "ns/iter"
           }
         ]
