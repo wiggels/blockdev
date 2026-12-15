@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797309911328,
+  "lastUpdate": 1797309913172,
   "repoUrl": "https://github.com/wiggels/blockdev",
   "entries": {
     "Benchmark": [
@@ -1585,6 +1585,79 @@ window.BENCHMARK_DATA = {
             "range": "± 0.1895",
             "unit": "x calib/syscall",
             "extra": "raw 1,672,746 ns/iter, calib/syscall 25,302 ns/iter on this runner"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "wiggels@gmail.com",
+            "name": "Hunter Wigelsworth",
+            "username": "wiggels"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "d957d54601384f62a6d5f80ddf7ef8e6880cfd50",
+          "message": "Merge pull request #29 from wiggels/fix/rustix-advisory\n\nchore(deps): bump rustix to 1.1.6 (RUSTSEC-2026-0486)",
+          "timestamp": "2026-12-14T22:42:59-06:00",
+          "tree_id": "d143ff2e4fe244d7cdfbd4f207118b810a7d799e",
+          "url": "https://github.com/wiggels/blockdev/commit/d957d54601384f62a6d5f80ddf7ef8e6880cfd50"
+        },
+        "date": 1797309912755,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "walk/disks/16",
+            "value": 11.7572,
+            "range": "± 0.1246",
+            "unit": "x calib/syscall",
+            "extra": "raw 298,550 ns/iter, calib/syscall 25,393 ns/iter on this runner"
+          },
+          {
+            "name": "walk/disks/256",
+            "value": 215.5464,
+            "range": "± 1.2504",
+            "unit": "x calib/syscall",
+            "extra": "raw 5,473,369 ns/iter, calib/syscall 25,393 ns/iter on this runner"
+          },
+          {
+            "name": "filters/system_256",
+            "value": 0.0716,
+            "range": "± 0.0005",
+            "unit": "x calib/cpu",
+            "extra": "raw 4,861 ns/iter, calib/cpu 67,908 ns/iter on this runner"
+          },
+          {
+            "name": "filters/find_by_name_miss_256",
+            "value": 0.0012,
+            "range": "± 0",
+            "unit": "x calib/cpu",
+            "extra": "raw 81 ns/iter, calib/cpu 67,908 ns/iter on this runner"
+          },
+          {
+            "name": "filters/find_anywhere_miss_256",
+            "value": 0.0237,
+            "range": "± 0.0001",
+            "unit": "x calib/cpu",
+            "extra": "raw 1,611 ns/iter, calib/cpu 67,908 ns/iter on this runner"
+          },
+          {
+            "name": "live/get_devices",
+            "value": 12.6042,
+            "range": "± 0.0599",
+            "unit": "x calib/syscall",
+            "extra": "raw 320,059 ns/iter, calib/syscall 25,393 ns/iter on this runner"
+          },
+          {
+            "name": "live/lsblk_spawn_reference",
+            "value": 65.4244,
+            "range": "± 0.2112",
+            "unit": "x calib/syscall",
+            "extra": "raw 1,661,322 ns/iter, calib/syscall 25,393 ns/iter on this runner"
           }
         ]
       }
