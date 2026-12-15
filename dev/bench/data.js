@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797309170617,
+  "lastUpdate": 1797309172435,
   "repoUrl": "https://github.com/wiggels/blockdev",
   "entries": {
     "Benchmark": [
@@ -1283,6 +1283,79 @@ window.BENCHMARK_DATA = {
             "range": "± 0.2286",
             "unit": "x calib/syscall",
             "extra": "raw 3,307,389 ns/iter, calib/syscall 93,960 ns/iter on this runner"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "wiggels@gmail.com",
+            "name": "Hunter Wigelsworth",
+            "username": "wiggels"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "09154100f0e0126bf7a8f30e90f5cd62e7230884",
+          "message": "Merge pull request #27 from wiggels/dependabot/cargo/cargo-patch-and-minor-6ecf85a799\n\nchore(deps)(deps): bump the cargo-patch-and-minor group with 2 updates",
+          "timestamp": "2026-12-14T22:30:10-06:00",
+          "tree_id": "803f2d64e40a550c4fc758fabf5c6473f2704fcb",
+          "url": "https://github.com/wiggels/blockdev/commit/09154100f0e0126bf7a8f30e90f5cd62e7230884"
+        },
+        "date": 1797309171991,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "walk/disks/16",
+            "value": 11.6319,
+            "range": "± 0.0493",
+            "unit": "x calib/syscall",
+            "extra": "raw 298,463 ns/iter, calib/syscall 25,659 ns/iter on this runner"
+          },
+          {
+            "name": "walk/disks/256",
+            "value": 211.2547,
+            "range": "± 0.6546",
+            "unit": "x calib/syscall",
+            "extra": "raw 5,420,585 ns/iter, calib/syscall 25,659 ns/iter on this runner"
+          },
+          {
+            "name": "filters/system_256",
+            "value": 0.0719,
+            "range": "± 0.0006",
+            "unit": "x calib/cpu",
+            "extra": "raw 4,920 ns/iter, calib/cpu 68,467 ns/iter on this runner"
+          },
+          {
+            "name": "filters/find_by_name_miss_256",
+            "value": 0.0012,
+            "range": "± 0",
+            "unit": "x calib/cpu",
+            "extra": "raw 82 ns/iter, calib/cpu 68,467 ns/iter on this runner"
+          },
+          {
+            "name": "filters/find_anywhere_miss_256",
+            "value": 0.0235,
+            "range": "± 0.0001",
+            "unit": "x calib/cpu",
+            "extra": "raw 1,609 ns/iter, calib/cpu 68,467 ns/iter on this runner"
+          },
+          {
+            "name": "live/get_devices",
+            "value": 12.5308,
+            "range": "± 0.0428",
+            "unit": "x calib/syscall",
+            "extra": "raw 321,527 ns/iter, calib/syscall 25,659 ns/iter on this runner"
+          },
+          {
+            "name": "live/lsblk_spawn_reference",
+            "value": 65.8406,
+            "range": "± 0.1891",
+            "unit": "x calib/syscall",
+            "extra": "raw 1,689,403 ns/iter, calib/syscall 25,659 ns/iter on this runner"
           }
         ]
       }
