@@ -803,7 +803,7 @@ mod tests {
         assert_eq!(sda.maj_min, MajMin::new(8, 0));
         assert_eq!(sda.size, 1_000_000 * 512);
         assert_eq!(sda.device_type, DeviceType::Disk);
-        assert!(sda.mountpoints.is_empty());
+        assert_eq!(sda.mountpoints, [] as [String; 0]);
 
         let kids = &sda.children;
         assert_eq!(names(kids), ["sda1", "sda2"]);
@@ -814,7 +814,7 @@ mod tests {
         assert_eq!(md0.device_type, DeviceType::Raid1);
         assert_eq!(md0.maj_min, MajMin::new(9, 0));
         assert_eq!(md0.mountpoints, ["/"]);
-        assert!(md0.children.is_empty());
+        assert_eq!(md0.children, [] as [BlockDevice; 0]);
 
         // same md0 under sdb1 too
         assert!(devs.devices[1].find_descendant("md0").is_some());
