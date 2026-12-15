@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796494007780,
+  "lastUpdate": 1797309170617,
   "repoUrl": "https://github.com/wiggels/blockdev",
   "entries": {
     "Benchmark": [
@@ -983,6 +983,84 @@ window.BENCHMARK_DATA = {
             "name": "live/lsblk_spawn_reference",
             "value": 3307389,
             "range": "± 21481",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "wiggels@gmail.com",
+            "name": "Hunter Wigelsworth",
+            "username": "wiggels"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "09154100f0e0126bf7a8f30e90f5cd62e7230884",
+          "message": "Merge pull request #27 from wiggels/dependabot/cargo/cargo-patch-and-minor-6ecf85a799\n\nchore(deps)(deps): bump the cargo-patch-and-minor group with 2 updates",
+          "timestamp": "2026-12-14T22:30:10-06:00",
+          "tree_id": "803f2d64e40a550c4fc758fabf5c6473f2704fcb",
+          "url": "https://github.com/wiggels/blockdev/commit/09154100f0e0126bf7a8f30e90f5cd62e7230884"
+        },
+        "date": 1797309170191,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "calib/cpu",
+            "value": 68467,
+            "range": "± 247",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "calib/syscall",
+            "value": 25659,
+            "range": "± 91",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "walk/disks/16",
+            "value": 298463,
+            "range": "± 1265",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "walk/disks/256",
+            "value": 5420585,
+            "range": "± 16797",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "filters/system_256",
+            "value": 4920,
+            "range": "± 43",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "filters/find_by_name_miss_256",
+            "value": 82,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "filters/find_anywhere_miss_256",
+            "value": 1609,
+            "range": "± 5",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "live/get_devices",
+            "value": 321527,
+            "range": "± 1097",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "live/lsblk_spawn_reference",
+            "value": 1689403,
+            "range": "± 4851",
             "unit": "ns/iter"
           }
         ]
